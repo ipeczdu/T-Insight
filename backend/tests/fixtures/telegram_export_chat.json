@@ -1,0 +1,70 @@
+{
+  "name": "T-Insight Test Group",
+  "type": "private_supergroup",
+  "id": 1987654321,
+  "messages": [
+    {
+      "id": 1,
+      "type": "service",
+      "date": "2024-03-01T09:00:00",
+      "date_unixtime": "1709283600",
+      "actor": "Test Admin",
+      "actor_id": "user1001",
+      "action": "create_group",
+      "title": "T-Insight Test Group",
+      "text": "",
+      "text_entities": []
+    },
+    {
+      "id": 2,
+      "type": "message",
+      "date": "2024-03-01T09:05:00",
+      "date_unixtime": "1709283900",
+      "from": "Test Admin",
+      "from_id": "user1001",
+      "text": "Hello from the synthetic test group.",
+      "text_entities": [{"type": "plain", "text": "Hello from the synthetic test group."}]
+    },
+    {
+      "id": 3,
+      "type": "message",
+      "date": "2024-03-01T09:06:00",
+      "date_unixtime": "1709283960",
+      "edited": "2024-03-01T09:10:00",
+      "edited_unixtime": "1709284200",
+      "from": "Test Member",
+      "from_id": "user1002",
+      "reply_to_message_id": 2,
+      "text": ["See ", {"type": "link", "text": "https://example.org/report"}, " for details."],
+      "text_entities": []
+    },
+    {
+      "id": 4,
+      "type": "message",
+      "date": "2024-03-01T09:07:00",
+      "date_unixtime": "1709284020",
+      "from": "Test Member",
+      "from_id": "user1002",
+      "photo": "photos/photo_1@01-03-2024_09-07-00.jpg",
+      "photo_file_size": 48213,
+      "width": 800,
+      "height": 600,
+      "text": "Site photo",
+      "text_entities": []
+    },
+    {
+      "id": 5,
+      "type": "message",
+      "date": "2024-03-01T09:08:00",
+      "date_unixtime": "1709284080",
+      "from": "Test Admin",
+      "from_id": "user1001",
+      "file": "files/report.pdf",
+      "file_name": "report.pdf",
+      "file_size": 102400,
+      "mime_type": "application/pdf",
+      "text": "",
+      "text_entities": []
+    }
+  ]
+}
